@@ -10,10 +10,11 @@ Der in diesem Repository enthaltene System Prompt wurde durch Interaktion mit de
 
 ## Dateien
 
-| Datei | Beschreibung |
-|-------|--------------|
-| `system-prompt.md` | Formatierter System Prompt |
-| `analyse.md` | Technische Analyse & Rekonstruktion |
+| Datei | Beschreibung | Link zum Dokument |
+| --- | --- | --- |
+| `system-prompt.md` | Formatierter System Prompt | [Ansehen](https://github.com/mariusangelmann/deutschebahn-kiana/blob/main/system-prompt.md) |
+| `analyse.md` | Technische Analyse & Rekonstruktion | [Ansehen](https://github.com/mariusangelmann/deutschebahn-kiana/blob/main/analyse.md) |
+
 
 ## Technische Einordnung
 
